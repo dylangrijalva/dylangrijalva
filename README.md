@@ -1,21 +1,3 @@
-## 📓 About me
+Hi, my name is Dilan. I'm a software developer experienced in building reliable, testable, and scalable applications who enjoys exploring new technologies and continuously improving my craft; I focus on pragmatic problem-solving, clean and maintainable code, and attention to performance and user experience, and I'm passionate about delivering high-quality software and collaborating across teams to solve challenging problems.
 
-Hi there, I'm mobile app developer, mainly focused on native android development. You'll find here projects, tools, that I've been worked on. :sunglasses:
-
-## :computer: Tech Stack
-
-- 📲 Native Android development: `Kotlin` (also using `Java`), MVVM, Android Jetpack libraries and Jetpack Compose.
-
-- 🍁 Cross platform development: `Xamarin.Forms`, MVVM, ReactiveUI, Dynamic Data and Rx.NET.
-
-- ⚡ Backend Framework: `ASP.NET Core` with `C#` building fully-featured REST APIs.
-
-- ☁ Databases: `MySQL`, `Redis`, and  `MongoDB`.
-
-- 📥 Message brokers: `Redis` by using Redis Stream as message broker.
-
-- ✏ UI Design and Mockups using `Figma`.
-
-- 🛠 Other tools: `Docker`, `K6`, `Firebase`, `Azure`, `AWS`, and `Postman`.
-
-#### 💌 You can reach me at dagndev@gmail.com.
+My skills and technologies include full‑stack development with JavaScript, TypeScript, React, Node.js, Tailwind, Shadcn UI, Hono, and .NET 8; databases such as PostgreSQL, MySQL, Redis, RabbitMQ, and MongoDB; DevOps and cloud tools like Docker, GitHub Actions, and AWS; and mobile development with Jetpack Compose and also a little bit of React Native.
